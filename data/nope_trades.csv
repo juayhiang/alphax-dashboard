@@ -1,5 +1,5 @@
 ticker,direction,shares,entry_date,target_exit,est_entry,stop,tp,order_id,status,exit_date,exit_price,dollar_pnl,bracket_from_fill
-APO,,85,2026-11-23,2026-12-03,116.7128,110.88,137.72,1200,closed_pending,,,,True
+APO,,85,2026-11-23,2026-12-03,116.7128,110.88,137.72,1200,closed,2026-12-07,120.14,291.31,True
 BLK,,8,2026-12-01,2026-12-11,1172.1263,1113.52,1383.11,1214,open,,,,True
 BMY,,162,2026-11-17,2026-11-27,60.7376,57.7,71.67,1182,closed,2026-11-30,61.2062,74.6,True
 ARE,,235,2026-11-17,2026-11-27,42.2755,40.16,49.89,1177,closed,2026-11-20,40.14,-503.32,True
