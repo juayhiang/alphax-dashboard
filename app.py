@@ -219,7 +219,9 @@ BUNDLES = {
 # Every other strategy is converted to net P&L at load time by ibkr_costs.apply_ibkr_costs().
 
 # 2026-10-22: retired / functional-test bots -- still listed and in the trade log, hidden by default on the two charts.
-RETIRED = {'MOM-SP100-001', 'VMA-PAIRS-HOURLY'}
+RETIRED = {'MOM-SP100-001', 'VMA-PAIRS-HOURLY',
+           # 2026-12-09 (user): Nov-round bots + EARN/AEARN/NOPE retired; SPINOFF/DESPAC closed out 9 Dec
+           'GEXPUT-001', 'SPINOFF-001', 'DESPAC-001', 'EARN-B03-001', 'AEARN-MOMO-001', 'NOPE-EOD-001'}
 
 
 def _is_retired(name):
